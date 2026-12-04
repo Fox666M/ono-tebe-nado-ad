@@ -23,7 +23,11 @@
 
 .header__logo {
   display: block;
-  width: 148px;
+  width: 134px;
+}
+
+.header__logo-image {
+  display: block;
 }
 
 .address {
@@ -188,7 +192,7 @@
   display: grid;
   grid-template-columns: 334px 1fr;
   gap: 25px;
-  margin: 120px 24px 0;
+  margin: 155px 24px 0;
 }
 
 .about__logo {
